@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Raw Wizzler measurement data
+data/raw/*
+!data/raw/.gitkeep
